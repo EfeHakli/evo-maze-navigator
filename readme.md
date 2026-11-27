@@ -7,7 +7,7 @@ basitçe amacımız: Ajanlara labirenti ezberletmek değil, sadece göz (lidar s
 
 #sistemi nasıl kurduk?
 
-projeyi anlaşılabilir kılmak adına 4 temiz modüle böldüm:
+projeyi anlaşılabilir kılmak adına 4 temiz modüle böldük:
 
 maze.py ortam : 10x10 labirentimizi oluşturduk. Ajanlar hedefe dümdüz koşup kolayca bitiremesin diye araya bilerek sahte çıkışlar (çıkmaz sokaklar) koyduk. Ajanın önünden 5 farklı açıyla  görünmez lidar ışınları gönderip duvar mesafesini ölçmesini sağladık.
 
@@ -52,15 +52,14 @@ Simülasyon Sonuçları : (70 küsur nesil test ettik)
 1. Evrimsel Sıçrama (Gen 11): İlk 10 nesil boyunca kimse çıkışı bulamazken, 11. nesilde denk gelen doğru mutasyon kombinasyonu tüm popülasyonun kaderini değiştirdi.
 2. Neden %100 Olmuyor?: 17. nesilden sonra en iyi rota (69.81) bulunmuş olmasına rağmen başarı oranının %38–%62 bandında gezmesinin sebebi bilerek koyduğumuz %2'lik ağır mutasyon oranı. Doğadaki gibi her nesilde bazı bireyler "kör" veya bozuk mutasyonlarla doğup eleniyor, bu da sistemin tek bir kalıba sıkışıp kalmasını önlüyor.
 
-![Simülasyon Ekran Görüntüsü](assets/simulation.png)
 
 ---
 
 Nasıl Çalıştırılır?
 
 ```bash
-# Gerekli kütüphaneleri kur
+# Gerekli kütüphaneleri kurun
 pip install numpy pygame-ce
 
-# Simülasyonu başlat (eğitimi hızlandırmak için F tuşuna basabilirsiniz)
+# Simülasyonu başlatın (eğitimi hızlandırmak için F tuşuna basabilirsiniz)
 python main.py
